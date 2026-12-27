@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stategrove"
+version = "0.1.0"
+description = "State machine for AI agent workflows in Python: nodes and routes, SQLite checkpoints after every step, human-in-the-loop pauses, resume after a crash, time travel and Mermaid diagrams. Zero dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["state-machine", "ai-agents", "workflow-engine", "human-in-the-loop", "agent-orchestration", "checkpointing", "sqlite", "mermaid", "python"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/stategrove"
+
+[project.scripts]
+stategrove = "stategrove.cli:main"
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
